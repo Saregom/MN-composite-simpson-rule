@@ -234,7 +234,7 @@ def crear_interfaz():
 
     # area de texto para la formula detallada
     tk.Label(frame_izq, text="Fórmula detallada:", bg="#f0f0f0", font=("Arial", 10, "bold")).pack()
-    texto_formula = scrolledtext.ScrolledText(frame_izq, width=50, height=15, font=("Courier", 9), wrap=tk.WORD)
+    texto_formula = scrolledtext.ScrolledText(frame_izq, width=50, height=20, font=("Courier", 9), wrap=tk.WORD)
     texto_formula.pack(pady=5)
 
     # Frame derecho para el grafico
